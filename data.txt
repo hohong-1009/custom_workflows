@@ -1,0 +1,2 @@
+GitHub Actions automate software workflows.
+Docker packages an application with everything it needs to run.
